@@ -1,0 +1,7 @@
+{
+  "name": "VentureMap",
+  "description": "A premium, map-first platform for founders to discover and connect with top venture capital investors. Features logo-based markers, stage-specific styling, and AI-powered insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
